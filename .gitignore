@@ -2,3 +2,8 @@
 /robots/.settings
 /robots/bin
 eclipse.bat
+.idea
+out
+.gitignore
+target
+Robots.iml
